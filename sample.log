@@ -1,0 +1,5 @@
+Dec 14 10:00:01 kali sshd[1234]: Failed password for root from 192.168.1.50 port 4455 ssh2
+Dec 14 10:00:03 kali sshd[1234]: Failed password for root from 192.168.1.50 port 4456 ssh2
+Dec 14 10:00:05 kali sshd[1234]: Failed password for admin from 192.168.1.50 port 4457 ssh2
+Dec 14 10:00:07 kali sshd[1234]: Failed password for test from 192.168.1.50 port 4458 ssh2
+Dec 14 10:00:09 kali sshd[1234]: Failed password for root from 192.168.1.50 port 4459 ssh2
